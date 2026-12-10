@@ -1,10 +1,14 @@
 name: CI Workflow
 
 # 1. Trigger the workflow on push or pull request to main
-on: push
+on:
+  workflow_run:
+    workflows: ["DjangoWorkflow"]
+    types:
+      - completed
 # 2. Define the jobs to run
 jobs:
-  build-and-test:
+  deploy:
     runs-on: ubuntu-latest
 
     # 3. Define the sequence of steps
