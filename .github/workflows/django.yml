@@ -2,8 +2,7 @@ name: Django CI/CD Workflow
 
 # 1. Trigger the workflow on push or pull request to main
 on:
-  workflow_dispatch
-  # push:
+  push:
   #   branches: [main]
   # pull_request:
   #   branches: [main]
