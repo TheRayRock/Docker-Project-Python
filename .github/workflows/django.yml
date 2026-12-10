@@ -1,18 +1,10 @@
 name: Django Docker CI/CD Workflow
 
 on:
-<<<<<<< HEAD
-  push:
-  #   branches: [main]
-  # pull_request:
-  #   branches: [main]
-=======
-  workflow_dispatch:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
->>>>>>> 3ca876dd5da4961c0351e2f462c3179e2d6f1a6d
+  workflow_run:
+    workflows: ["CIWorkflow"]
+    types:
+      - completed
 
 jobs:
   build-and-test:
